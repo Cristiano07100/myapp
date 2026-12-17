@@ -1,6 +1,0 @@
-name=File
-frame 0: 640x480
-frame 1: 640x480
-frame 2: 640x480
-frame 3: 640x480
-frame 4: 640x480
