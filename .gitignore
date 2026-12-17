@@ -1,0 +1,35 @@
+# ===== 构建输出 =====
+build/
+build-*/
+x64/
+x86/
+Debug/
+Release/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.ninja*
+.ninja_*
+
+# ===== 编译产物 =====
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+*.exp
+
+# ===== IDE 本地配置 =====
+*.user
+*.pro.user
+CMakeLists.txt.user*
+.qtcreator/
+CMakeLists.txt.user
+.vs/
+.vscode/
+
+# ===== 系统 =====
+Thumbs.db
+.DS_Store
+desktop.ini
