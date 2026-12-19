@@ -13,3 +13,4 @@ public:
     virtual void close() = 0;                // 关闭
     virtual std::string name() const = 0;    // "File" / "Video"
 };
+

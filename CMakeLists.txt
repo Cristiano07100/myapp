@@ -19,6 +19,7 @@ add_executable(visionApp
     src/core/IFrameSource.h
     src/core/FileSource.h
     src/core/FileSource.cpp
+    src/core/FrameQueue.h
 
 )
 target_include_directories(visionApp PRIVATE src ${OpenCV_INCLUDE_DIRS})
